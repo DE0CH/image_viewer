@@ -1,0 +1,13 @@
+{
+  "name": "image-viewer",
+  "version": "1.0.0",
+  "description": "A small Electron app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-reloader": "^1.2.3"
+  }
+}
